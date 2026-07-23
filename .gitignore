@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# TensorFlow / Keras model files (large binaries — regenerate via train.py)
+saved_models/best_lstm_model.keras
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# Logs
+*.log
+
+# Temp / helper scripts
+create_colab_notebook.py
+create_notebook.py
+create_samples.py
+
+# Flask session data
+flask_session/
